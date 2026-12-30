@@ -16,6 +16,10 @@ app.use('/api/auth', authRoutes);
 app.use('/api/items', itemRoutes);
 app.use('/api/sales', salesRoutes);
 app.use('/api/item-extras', require('./routes/item_extras'));
+app.use('/api/cash-drawer', require('./routes/cash_drawer'));
+app.use('/api/customers', require('./routes/customers'));
+app.use('/api/reports', require('./routes/reports'));
+app.use('/api/time-clock', require('./routes/time_clock'));
 
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, '0.0.0.0', () => {
